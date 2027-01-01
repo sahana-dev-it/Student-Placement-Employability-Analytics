@@ -34,3 +34,15 @@ SELECT
 FROM placement_data
 GROUP BY status
 ORDER BY status;
+
+-- ==========================================
+-- Query 04: Salary Analysis
+-- ==========================================
+
+SELECT
+    COUNT(salary) AS students_with_salary,
+    ROUND(AVG(salary), 2) AS average_salary,
+    MIN(salary) AS minimum_salary,
+    MAX(salary) AS maximum_salary
+FROM placement_data
+WHERE status = 'Placed';
