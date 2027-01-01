@@ -69,6 +69,24 @@ ORDER BY total_students DESC;
 
 ![SQL Placement Status](Images/SQL/sql_01_placement_status.png)
 
+### Academic Performance vs Placement
+
+| Academic Score | Not Placed | Placed |
+|---|---:|---:|
+| SSC | 57.54 | 71.72 |
+| HSC | 58.40 | 69.93 |
+| Degree | 61.13 | 68.74 |
+| MBA | 61.61 | 62.58 |
+
+**Key Insight:**
+
+Placed students showed higher average SSC, HSC and Degree scores.
+The difference in MBA scores between the two groups was relatively small.
+
+![Academic Performance SQL Analysis](Images/SQL/sql_03_academic_performance.png)
+
+![Academic Performance Comparison](Images/SQL/academic_performance_comparison.png)
+
 ### 3. Python Exploratory Data Analysis
 
 *Planned*
